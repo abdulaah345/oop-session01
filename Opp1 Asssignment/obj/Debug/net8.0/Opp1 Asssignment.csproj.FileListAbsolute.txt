@@ -1,0 +1,14 @@
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.GeneratedMSBuildEditorConfig.editorconfig
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.AssemblyInfoInputs.cache
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.AssemblyInfo.cs
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.csproj.CoreCompileInputs.cache
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\bin\Debug\net8.0\Opp1 Asssignment.exe
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\bin\Debug\net8.0\Opp1 Asssignment.deps.json
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\bin\Debug\net8.0\Opp1 Asssignment.runtimeconfig.json
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\bin\Debug\net8.0\Opp1 Asssignment.dll
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\bin\Debug\net8.0\Opp1 Asssignment.pdb
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.dll
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\refint\Opp1 Asssignment.dll
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.pdb
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\Opp1 Asssignment.genruntimeconfig.cache
+E:\دروس تانية بكالوريا\Opp1 Asssignment\Opp1 Asssignment\obj\Debug\net8.0\ref\Opp1 Asssignment.dll
